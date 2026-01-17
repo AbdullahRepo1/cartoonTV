@@ -1,0 +1,32 @@
+class AppNamed {
+static const String deleteAll = "حذف الكل";
+static const String connectionDown = "انقطع الأتصال بالأنترنت";
+static const String adMess1 = " الأعلانات حتى يستمر التطبيق بشكل مجاني ";
+static const String adMess2 = " متشكرين حسن تفهمكم ";
+static const String homeMissedConnectionDetail = "عند الأتصال بالأنترنت سوف سيتم فتح التطبيق تلقائيا ";
+static const String mainHeaderText = "مرحبًا بك في تطبيق كرتون تي في";
+static const String subHeaderText = " استمتع وشاهد المسلسلات الكرتونيه المفضله لديك";
+static const String carouselText ="أحدث المسلسلات المضافة";
+static const String searchHeader ="قائمة البحــث";
+static const String searchText =" ابحث عن مسلسلك المفضل ";
+static const String partNaming = "الموسم ";
+static const String videoLoading = 'جاري تحضير الفيديو يرجى الأنتظار ....';
+static const String othersError = 'حدث خطأ غير متوقع ';
+static const String apiPlayerError = ' $othersError أثناء تحضير الفيديو ';
+static const String videoErrorDetailOfPlayer = 'قد يكون الفيديو محذوف ، أو تم منع الوصول إليه . ';
+static const String loadPlayListErrorDetail = "قد تكون قائمة التشغيل هذه تم حذفها ، أو لا يمكن الوصول إليه . ";
+static const String connectError = 'لا يوجد اتصال بالأنترنت ';
+static const String connectDetailError = 'تأكد من الاتصال بالأنترنت ، ثم قم بإعادة المحاولة مرة أخرى .';
+static const String retry= "إعادة المحاوله";
+static const String goBack= "رجوع";
+static const String yes= " نعم ";
+static const String no = " لا ";
+static const String seriesNumber = "عدد الحلقات : ";
+static const String seriesStatus = "الحالة :";
+static const String imgSrc = "https://www.dropbox.com/scl/fi";
+static const String confirmText= "هل تريد حذف جميع الفيديوهات التي تمت مشاهدتها";
+static const String rewardAdUnit = 'ca-app-pub-3940256099942544/5224354917';//ca-app-pub-9368997021087368/4108172256
+static const String interstitialAdUnit = "ca-app-pub-3940256099942544/1033173712";//ca-app-pub-9368997021087368/7629480832
+static const String bannerAdUnit = 'ca-app-pub-3940256099942544/9214589741';//ca-app-pub-9368997021087368/9984181438
+static const String smallBannerAdUnit = 'ca-app-pub-3940256099942544/9214589741';//ca-app-pub-9368997021087368/3450530854
+}
